@@ -48,6 +48,7 @@
                                 <tr>
                                     <td class="label">Openfire</td>
                                     <td><ul>
+                                        <li>Various security enhancements</li>
                                         <li>Support XEP-0467: XMPP over QUIC</li>
                                         <li>Bump support for modern SASL (authentication) mechanism</li>
                                         <li>Support XEP-0474: SASL SCRAM Downgrade Protection</li>
@@ -71,7 +72,7 @@
                         <thead>
                         <tr>
                             <th class="nothing">&nbsp;</th>
-                            <th>Version 3.2.0, Q3 2026</th>
+                            <th>Version 3.2.0, Q4 2026</th>
                             <th>Future</th>
                         </tr>
                         </thead>
